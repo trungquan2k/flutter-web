@@ -1,0 +1,12 @@
+name: feature
+description: Scaffold a clean-architecture feature for personal_ideal_web (domain/data/presentation).
+version: 0.1.0+1
+environment:
+  mason: ">=0.1.0-dev.52 <0.2.0"
+
+vars:
+  name:
+    type: string
+    description: Feature name in snake_case or single word (e.g. profile, order_history)
+    default: sample
+    prompt: Feature name?

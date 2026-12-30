@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "lib/gen/**"
+    # Mason templates — {{mustache}} paths are not real Dart sources
+    - "bricks/**"
+  errors:
+    todo: ignore
+
+linter:
+  rules:
+    use_super_parameters: true
+    await_only_futures: true

@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Personal Ideal [DEV]",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_dev.dart",
+      "deviceId": "chrome",
+      "args": [
+        "--dart-define=FLAVOR=dev"
+      ]
+    },
+    {
+      "name": "Personal Ideal [STG]",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_stg.dart",
+      "deviceId": "chrome",
+      "args": [
+        "--dart-define=FLAVOR=stg"
+      ]
+    },
+    {
+      "name": "Personal Ideal [PROD]",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_prod.dart",
+      "deviceId": "chrome",
+      "args": [
+        "--dart-define=FLAVOR=prod"
+      ]
+    }
+  ]
+}

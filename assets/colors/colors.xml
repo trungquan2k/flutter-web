@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexusPrimary">#6366F1</color>
+    <color name="nexusCyan">#06B6D4</color>
+    <color name="nexusDarkBg">#090D16</color>
+    <color name="nexusSurface">#151E32</color>
+    <color name="flavorDev">#10B981</color>
+    <color name="flavorStg">#F59E0B</color>
+    <color name="flavorProd">#6366F1</color>
+</resources>

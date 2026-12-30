@@ -1,0 +1,4 @@
+# Local Mason bricks for personal_ideal_web
+bricks:
+  feature:
+    path: bricks/feature
